@@ -1,0 +1,115 @@
+* {
+
+margin:0;
+
+padding: 0;
+
+}
+
+html,body {
+    background-color: rgb(236, 195, 195);
+    color: rgb(126, 101, 72);
+
+height: 100%;
+
+}
+
+header, main, footer {
+    width: 1040px;
+    margin: 0 auto;
+
+
+
+}
+.main__img—float{
+    width: 550px;
+    margin-right: 40px;
+    float:left
+}
+
+#wrapper{
+
+min-height: 100%;
+
+height: auto !important;
+
+height: 100%;
+
+width: 100%;
+
+}
+
+header{
+
+height:120px;
+
+}
+
+main{
+
+padding-bottom: 100px;
+
+}
+
+footer{
+
+margin: -100px auto 0;
+
+position: relative;
+
+height: 100px;
+
+}
+
+#panorama {
+
+width: 100%;
+
+height: 150px;
+
+background: url(../content/6.jpg) no-repeat center 70%;
+
+background-size: cover;
+
+}
+
+.services__img {
+    width: 240px;
+        background-size: cover; height: 210px;
+}
+.services_item{
+    margin: 40px;
+    width: 240px;
+    float: left;
+}
+.services {
+    padding: 35px;
+    border: 5px;
+
+}
+.clearfix::after {
+
+content: "";
+display: table;
+clear: both;
+
+}
+.h1_invisible{
+    visibility: hidden;
+}
+#onas{
+    width: 100%;
+    height: 100%;
+}
+.onas_text{
+    display: block;
+    margin-left:auto;
+    margin-right: auto;
+    width: 60%;
+}
+.onas_moment{
+     display: block;
+     margin-left: auto;
+     margin-right: auto;
+     width: 50%;
+}
